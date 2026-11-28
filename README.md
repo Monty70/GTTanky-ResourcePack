@@ -1,7 +1,7 @@
 # GameTeam Tanky — Resource Pack
 
-Oficiální Resource Pack pro server **GameTeam Tanky** (modely tanků, ikony, 2D HUD zaměřovač, Sniper optika a dalekohled).
+Oficiální Resource Pack pro server **GameTeam Tanky** (2D HUD zaměřovač, zakřivené popisky oblouků, Sniper optika a dalekohled).
 
 - Aktuální soubor: `tanks-visuals-pack.zip`
-- Verze: `v1.0`
-- SHA-1: `7badad84870cf54c5e85f55d27ec019d65165f6d`
+- Verze: `v1.1`
+- SHA-1: `b6f05d358291aaad445be2606087d8fd8ae1f0d0`
